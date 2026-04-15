@@ -1,0 +1,94 @@
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 15px;
+  align-items: center;
+}
+.form-cont {
+  width: 600px;
+  margin: 5px 10px;
+  padding: 20px;
+  border: 4px solid black;
+  border-radius: 15px;
+  background-color: #fcb5d8;
+  box-shadow: 5px 4px 30px rgba(0, 0, 0, 0.6);
+}
+h2 {
+  font-size: 35px;
+  font-weight: 600;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+button {
+  border-radius: 15px;
+  padding: 10px;
+  background-color: #da75ac;
+}
+button:hover {
+  background-color: #ad6c90;
+}
+.links {
+  flex-direction: row;
+  width: 700px;
+  height: auto;
+  margin-top: 20px;
+  margin-bottom: 100px;
+}
+.link {
+  padding: 10px 10px;
+}
+.link:hover {
+  background-color: #da75ac;
+  transform: scale(1);
+}
+.contact__description {
+  font-size: 25px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  line-height: 1.9;
+}
+.contact__email {
+  font-weight: 700;
+  margin: 50px 0;
+}
+.contact__social {
+  transition: 0.3s;
+}
+.contact__social:hover {
+  transform: scale(1.2);
+}
+@media (max-width: 460px) {
+  .contact {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .links {
+    flex-direction: row;
+    width: 400px;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 50px;
+  }
+  .link {
+    font-size: 20px;
+    font-weight: 200;
+    border-radius: 5px;
+    box-shadow: none;
+  }
+  .form-cont {
+    width: 300px;
+    justify-self: center;
+  }
+  .contact__description {
+    text-align: center;
+  }
+
+  .contact__socials {
+    justify-self: center;
+  }
+}
